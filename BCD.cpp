@@ -16,7 +16,7 @@ public:
       x *= -1;
     }
     if (x > 1e10) {
-      assert("Input is out of bounds" && 0);
+      throw std::runtime_error("Big Number!");
     }
 
     int decimal = std::floor(x);
